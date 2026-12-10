@@ -18,10 +18,10 @@ The CAPACITI Software Testing & Quality Assurance programme is a one-month pract
 
 | Area | Status |
 |---|---|
-| Test Plans | In Progress |
-| Manual Testing | Not Started |
-| Test Cases | Not Started |
-| Bug Reports | Not Started |
+| Test Plans | Submitted |
+| Manual Testing | Submitted |
+| Test Cases | Submitted |
+| Bug Reports | Submitted |
 | API Testing | Not Started |
 | Automation Testing | Not Started |
 | Test Results | Not Started |
