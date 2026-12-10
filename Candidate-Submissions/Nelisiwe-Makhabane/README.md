@@ -16,7 +16,7 @@ Hi, I'm Nelisiwe, a Junior Software Engineer in Cape Town. In this programme I'm
 - [x] Week 1: Test plan, 15+ test cases, execution evidence, bug log
 - [x] Week 2: Bug reports, classification, regression evidence, findings report
 - [x] Week 3: Postman collection, API results, automation scripts
-- [x] Week 4: Final QA project, report and presentation
+- [ ] Week 4: Final QA project, report and presentation
 
 ## Important files
 ## Week 1 — RoadReady
