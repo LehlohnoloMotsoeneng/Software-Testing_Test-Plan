@@ -13,10 +13,10 @@ Hi, I'm Nelisiwe, a Junior Software Engineer in Cape Town. In this programme I'm
 - Selenium or Cypress (automation, still to choose)
 
 ## Progress
-- [ ] Week 1: Test plan, 15+ test cases, execution evidence, bug log
-- [ ] Week 2: Bug reports, classification, regression evidence, findings report
-- [ ] Week 3: Postman collection, API results, automation scripts
-- [ ] Week 4: Final QA project, report and presentation
+- [x] Week 1: Test plan, 15+ test cases, execution evidence, bug log
+- [x] Week 2: Bug reports, classification, regression evidence, findings report
+- [x] Week 3: Postman collection, API results, automation scripts
+- [x] Week 4: Final QA project, report and presentation
 
 ## Important files
 (I'll add links here as I upload my work.)
