@@ -1,8 +1,9 @@
-# Week 1 - Test Cases
+
+# Week 1 and Week 2 - Test Cases
 
 CAPACITI Online Register
 
-16 planned test cases: 14 positive and 2 negative.
+19 planned test cases: 16 positive and 3 negative.
 
 ## TC001 - Valid login
 
@@ -133,3 +134,27 @@ This test description was restored from the earlier test case draft; execution s
 **Steps:** Log in as an administrator, create a test cohort with valid details and check the cohort list.
 
 **Expected result:** The new cohort is saved and appears in the cohort list.
+
+## TC017 - Temporary password email
+
+**Type:** Positive testing
+
+**Steps:** Log in as a Super Admin, create a new user account with a valid CAPACITI email address and check whether the user receives a temporary password via email.
+
+**Expected result:** The user account is created and the temporary password is sent to the registered email address.
+
+## TC018 - Random status check-in
+
+**Type:** Negative testing
+
+**Steps:** Log in as a candidate without signing in for daily attendance. Wait for a random status check-in notification.
+
+**Expected result:** The candidate should not receive a random status check-in notification if they have not signed in for attendance, assuming this is the intended attendance rule.
+
+## TC019 - Password reset notification
+
+**Type:** Positive testing
+
+**Steps:** Open the login page, select Forgot Password, enter a registered email address and submit the request. Log in as a Super Admin and check the notifications and password reset requests.
+
+**Expected result:** The Super Admin receives the password reset request and is able to process it so that the user can reset their password.
