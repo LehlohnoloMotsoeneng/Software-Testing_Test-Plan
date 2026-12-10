@@ -1,3 +1,25 @@
 ﻿# Kamva Maqinana — Software Testing & QA Submissions
 
-This folder contains QA testing deliverables, test plans, manual test cases, bug reports, and test evidence.
+- **Full Name:** Kamva Maqinana
+- **Programme:** CAPACITI — Software Testing & Quality Assurance (QA)
+- **Location:** Cape Town, South Africa
+
+## Brief Introduction
+Software developer and QA candidate building full-stack applications and documenting structured manual test plans, test cases, execution evidence, and defect findings across the CAPACITI Software Testing & Quality Assurance programme.
+
+## Tools & Technologies Used
+- **Manual & QA Documentation:** Test plans, test cases, defect logs, execution walkthroughs, screenshot evidence
+- **Development & Version Control:** Visual Studio Code, Windows PowerShell, Git, GitHub
+- **Technical Stack Familiarity:** JavaScript, TypeScript, React, Vite, Node.js, Express, Python (Flask, Django), Java (Spring Boot), C# (.NET), SQL / MySQL / PostgreSQL
+
+## Completed Activities
+- **Week 1 Test Plan:** Created 01-Test-Plans/Week-1-Test-Plan.md for the Mawethu Gym Access application.
+- **Week 1 Manual Testing Walkthrough & Evidence:** Committed manual testing documentation and screenshots (FIG-01 through FIG-14) in 02-Manual-Testing/.
+
+## Key Project Files
+- [Week 1 Test Plan](01-Test-Plans/Week-1-Test-Plan.md)
+- [Manual Testing Overview](02-Manual-Testing/README.md)
+- [Mawethu Gym Manual Testing Deliverables (.docx)](02-Manual-Testing/docs/Manual_Testing_Deliverables_Mawethu_Gym_Access.docx)
+
+## Final QA Project Summary
+*Planned for Week 4 (08-Final-QA-Project/):* End-to-end QA testing of an e-commerce application covering test planning, test cases, execution evidence, defect reporting, API testing, introductory automation, final QA report, and presentation.
