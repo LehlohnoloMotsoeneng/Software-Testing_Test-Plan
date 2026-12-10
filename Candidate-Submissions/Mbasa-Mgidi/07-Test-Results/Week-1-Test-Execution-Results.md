@@ -24,7 +24,7 @@ During Week 1, I focused on testing the main features of the system. During Week
 - TC013: Candidate submission displayed. - Pass
 - TC014: Scorecard and feedback saved and displayed. - Pass
 - TC015: Test account created. - Pass
-- TC016: Test cohort created. - Reported pass (evidence pending)
+
 
 The Week 1 results are carried over from the initial testing records.
 
