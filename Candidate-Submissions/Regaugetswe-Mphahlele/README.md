@@ -2,11 +2,6 @@
 
 **Programme:** CAPACITI Software Testing & Quality Assurance
 
-## Introduction
-
-I am a full-stack software developer with a background in ICT: Multimedia
-Applications from Cape Peninsula University of Technology. This folder
-organises my QA learning submissions.
 
 ## Tools and technologies
 
