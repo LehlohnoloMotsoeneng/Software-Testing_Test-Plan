@@ -1,3 +1,4 @@
+
 # Week 1 - Manual Testing Evidence
 
 I used the candidate, mentor and administrator modules to test the CAPACITI Online Register. I recorded screenshots where available to show the system behaviour.
@@ -78,3 +79,16 @@ Screenshot evidence pending.
 
 ## TC016 - Reset Password
 
+## TC017 - Temporary password email
+
+![Temporary password email failure](screenshots/TC017-email-failure.png)
+
+## TC018 - Random status check-in
+
+![Random status check-in for absent candidate](screenshots/TC018-random-check-in.png)
+
+## TC019 - Password reset notification
+
+![Password reset request](screenshots/TC019-password-reset.png)
+
+![Super Admin notifications](screenshots/TC019-admin-notifications.png)
