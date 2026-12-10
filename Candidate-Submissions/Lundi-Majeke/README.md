@@ -48,7 +48,7 @@ The following activities form part of my learning and practical experience:
 https://tech-geeks-capaciti.vercel.app/
 
 **GitHub Repository:**  
-https://github.com/RegaugetsweMphahlele/TechGeeks-Online-Register-WFH-Management-System
+https://github.com/NqobileLundi99/TechGeeks-Online-Register-WFH-Management-System
 
 ### QA Documentation
 
