@@ -1,0 +1,75 @@
+{
+	"id": "6b1a72bb0448dbe6ec22051b",
+	"name": "Capaciti API Tests",
+	"timestamp": "2026-12-10T09:37:01.870Z",
+	"collection_id": "D85F81Aa1a5478afD9eFCF83",
+	"folder_id": 0,
+	"environment_id": "843f41de-687b-46f0-91d8-6f746d11a5fc",
+	"totalPass": 55,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-10T09:36:59.168Z",
+	"totalFail": 0,
+	"results": [],
+	"count": 1,
+	"totalTime": 0,
+	"collection": {
+		"requests": [
+			{
+				"id": "cdfda27B3888D1CcB66B5F5D"
+			},
+			{
+				"id": "E2eEAABA7EfBeC9aB9a1deb5"
+			},
+			{
+				"id": "D9E8be076c54207b0f5deE8E"
+			},
+			{
+				"id": "6b9db1C8F101D8F5bf73ecE4"
+			},
+			{
+				"id": "da8B0e611B6d8efDda9f4cF8"
+			},
+			{
+				"id": "CAC4d3d5ddE9ceF8Af411b6D"
+			},
+			{
+				"id": "F9BeD476454DFf247cCe61B5"
+			},
+			{
+				"id": "CA27a35a9DbFFC5E9e381d2e"
+			},
+			{
+				"id": "15B70dA56d0EEFcBf457a8c6"
+			},
+			{
+				"id": "BadCa506daF57D6ceeC1C2a0"
+			},
+			{
+				"id": "D91429b918eB9d6DB6FC524D"
+			},
+			{
+				"id": "2AeE4FCeb89A6c0BAf47FfF3"
+			},
+			{
+				"id": "c91af126ff012B8bE7fcdcdD"
+			},
+			{
+				"id": "c8A3C88D567DAeDeeF6FB6Cc"
+			},
+			{
+				"id": "a9cAdE7E4F938C3D9fEbAD7C"
+			},
+			{
+				"id": "ecc474d88e9de39A8da387d7"
+			},
+			{
+				"id": "d63C76F213c9929b8e8B5d9A"
+			},
+			{
+				"id": "Dfac0f3Fee79a4FbDeA98B5F"
+			}
+		]
+	}
+}
