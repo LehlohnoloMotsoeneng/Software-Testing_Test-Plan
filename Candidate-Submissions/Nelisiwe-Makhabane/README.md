@@ -20,9 +20,9 @@ Hi, I'm Nelisiwe, a Junior Software Engineer in Cape Town. In this programme I'm
 
 ## Important files
 ## Week 1 — RoadReady
-- [Test plan](01-Test-Plans/roadready-week-1-test-plan.md)
-- [Submission summary](01-Test-Plans/roadready-week-1-submission-summary.md)
-- [Test cases](03-Test-Cases/roadready-week-1-test-cases.md)
+* [Submission summary](07-Test-Results/roadready-week-1-submission-summary.md)
+* [Defect log](04-Bug-Reports/roadready-week-1-defect-log.md)
+* [Evidence screenshots](02-Manual-Testing/)
 - [Execution log](02-Manual-Testing/roadready-week-1-execution-log.md)
 - [Defect log](02-Manual-Testing/roadready-week-1-defect-log.md)
 - [Evidence screenshots](02-Manual-Testing/roadready-evidence/)
