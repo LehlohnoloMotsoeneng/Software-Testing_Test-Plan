@@ -11,11 +11,13 @@
 
 Regression testing checks that previously working behavior remains correct after a change. No RoadReady code change or fixed build was provided, so a post-fix regression run cannot be claimed.
 
-RR-16 was checked again at narrow viewports during this QA exercise and the overflow was still observable. This is a reproduction/retest of the existing issue, **not** a post-fix regression test.
+RR-16 was checked again at 375 × 812 and 320 × 720; the overflow remained observable. These Week 2 rechecks are recorded in the [Week 2 execution log](./roadready-week-2-execution-log.md). This is reproduction/retest of the existing issue, **not** a post-fix regression test.
+
+The baseline results below are from Week 1; post-fix results remain unrun.
 
 ## Retest suite for after DEF-001 is fixed
 
-| Case | Baseline result | Post-fix regression result |
+| Case | Week 1 baseline result | Post-fix regression result |
 |---|---|---|
 | RR-01 — Landing page loads | Pass | Not Run — awaiting a fixed build |
 | RR-05 — Get started opens registration | Pass | Not Run — awaiting a fixed build |

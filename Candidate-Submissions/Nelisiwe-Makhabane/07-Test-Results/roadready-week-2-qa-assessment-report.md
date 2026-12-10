@@ -10,7 +10,7 @@
 
 ## Executive summary
 
-Eighteen browser test cases were documented and executed to the extent safe without a test account or service-owner approval. Sixteen passed, one failed, and one was not run. The failed case found reproducible horizontal overflow on the public landing page at narrow mobile widths. Google sign-in was not completed; authenticated and traffic-service workflows were not tested.
+The **Week 1 baseline** contained 18 cases: 16 passed, 1 failed, and 1 was not run. Those totals are not Week 2 execution results. In Week 2, RR-16 was rechecked at 375 × 812 and 320 × 720; horizontal overflow was reproduced at both sizes. No fixed build was available, so post-fix regression was not run. Google sign-in and authenticated/traffic-service workflows remain untested.
 
 ## Assessment by area
 
@@ -30,7 +30,9 @@ DEF-001 is classified as a responsive UI/usability issue. Suggested severity is 
 
 ## Regression status
 
-No fix/build was available, so post-fix regression testing was not run. RR-16 was reproduced again before a fix; this confirms the current issue but is not a regression pass. A focused retest suite is in the [Week 2 regression results](./roadready-week-2-regression-results.md).
+No fix/build was available, so post-fix regression testing was not run. The Week 2 observations are recorded in the [Week 2 execution log](./roadready-week-2-execution-log.md); they confirm the current issue but are not regression passes. A focused retest suite is in the [Week 2 regression results](./roadready-week-2-regression-results.md).
+
+The Week 2 submission ZIP includes the Week 1 execution log and test cases only as clearly labeled baseline references; they are not Week 2 work.
 
 ## QA recommendation
 
@@ -38,7 +40,7 @@ Do not treat this limited public-page assessment as sign-off for the full servic
 
 ## Week 2 concepts applied
 
-- **Test execution and validation:** Compared observed behavior with each case's expected result and recorded Pass, Fail, or Not Run.
+- **Test execution and validation:** Compared the Week 2 RR-16 rechecks with their expected result; the Week 1 suite totals are explicitly treated as historical baseline.
 - **Defect lifecycle:** Recorded DEF-001 as New/Open; fix, retest, and closure remain pending.
 - **Severity vs. priority:** Severity describes user impact; priority describes urgency. Both values are explicitly provisional.
 - **Regression testing:** Distinguished reproducing an unfixed issue from testing a new build after a fix.
