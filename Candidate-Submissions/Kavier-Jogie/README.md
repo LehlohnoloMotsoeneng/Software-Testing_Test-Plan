@@ -47,9 +47,3 @@ The CAPACITI Software Testing & Quality Assurance programme is a one-month pract
 The final project will involve evaluating an e-commerce application through functional testing, test case execution, defect reporting, API validation and introductory test automation.
 
 Detailed findings, testing evidence and the final QA report will be documented in the project folder.
-
----
-
-*This repository documents my learning progress, practical testing experience and development as a Quality Assurance practitioner.*
-
-**Learn. Test. Analyse. Improve.**
