@@ -76,6 +76,5 @@ Screenshot evidence pending.
 
 ![User list](screenshots/TC015-user-list.png)
 
-## TC016 - Manage cohorts
+## TC016 - Reset Password
 
-Screenshot evidence pending.
